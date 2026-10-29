@@ -5,7 +5,7 @@ Computer Science student based in Brazil.
 ## About
 
 - 🎓 Computer Science student
-- 💻 Interested in Networking and Infrastructure
+- 💻 Interested in Networking and Infrastructure and IA Building
 - 🌐 Advanced English (C1)
 - 📚 Always learning and building projects
 
