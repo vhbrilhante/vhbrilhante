@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="100%" alt="Pingente de jade balançando ao vento ao lado da palavra brilhante" src="img/brilhante.gif">
+  <img width="100%" alt="Pingente de jade balançando ao vento diante de uma parede ao sol, com sombra de folhas e a palavra brilhante" src="img/brilhante-parede.webp">
 </p>
 
 ## oi, eu sou o victor, de redes e infra, em Porto Velho, Brasil
