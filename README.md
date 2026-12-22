@@ -26,7 +26,7 @@
 
 <p>
   <a href="https://github.com/vhbrilhante?tab=repositories">
-    <img width="52%" align="right" alt="Estatísticas do GitHub do Victor" src="https://github-readme-stats.vercel.app/api?username=vhbrilhante&show_icons=true&hide_border=true&hide_rank=true&hide=stars,issues&locale=pt-br&theme=transparent&title_color=3D6BFF&icon_color=3D6BFF" />
+    <img width="52%" align="right" alt="Estatísticas do GitHub do Victor" src="https://github-readme-stats.vercel.app/api?username=vhbrilhante&show_icons=true&hide_border=true&hide_rank=true&hide=stars,issues&locale=pt-br&theme=transparent&title_color=3D6BFF&icon_color=3D6BFFicon_color=3D6BFF&text_color=7A8290" />
   </a>
 
   <img width="13%" alt="Python" src="img/logos/python.svg">
@@ -51,10 +51,10 @@
 **projetos:**
 
 <p align="center">
-  <a href="https://github.com/vhbrilhante/radar-enchant"><img align="center" alt="radar enchant" src="https://github-readme-stats.vercel.app/api/pin/?username=vhbrilhante&repo=radar-enchant&theme=transparent&title_color=3D6BFF&icon_color=3D6BFF" /></a>
-  <a href="https://github.com/vhbrilhante/QIQ-WIRE"><img align="center" alt="qiq-wire" src="https://github-readme-stats.vercel.app/api/pin/?username=vhbrilhante&repo=QIQ-WIRE&theme=transparent&title_color=3D6BFF&icon_color=3D6BFF" /></a>
-  <a href="https://github.com/vhbrilhante/cicle"><img align="center" alt="cicle" src="https://github-readme-stats.vercel.app/api/pin/?username=vhbrilhante&repo=cicle&theme=transparent&title_color=3D6BFF&icon_color=3D6BFF" /></a>
-  <a href="https://github.com/vhbrilhante/pangiz"><img align="center" alt="pangiz" src="https://github-readme-stats.vercel.app/api/pin/?username=vhbrilhante&repo=pangiz&theme=transparent&title_color=3D6BFF&icon_color=3D6BFF" /></a>
+  <a href="https://github.com/vhbrilhante/radar-enchant"><img align="center" alt="radar enchant" src="https://github-readme-stats.vercel.app/api/pin/?username=vhbrilhante&repo=radar-enchant&theme=transparent&title_color=3D6BFF&icon_color=3D6BFFicon_color=3D6BFF&text_color=7A8290" /></a>
+  <a href="https://github.com/vhbrilhante/QIQ-WIRE"><img align="center" alt="qiq-wire" src="https://github-readme-stats.vercel.app/api/pin/?username=vhbrilhante&repo=QIQ-WIRE&theme=transparent&title_color=3D6BFF&icon_color=3D6BFFicon_color=3D6BFF&text_color=7A8290" /></a>
+  <a href="https://github.com/vhbrilhante/cicle"><img align="center" alt="cicle" src="https://github-readme-stats.vercel.app/api/pin/?username=vhbrilhante&repo=cicle&theme=transparent&title_color=3D6BFF&icon_color=3D6BFFicon_color=3D6BFF&text_color=7A8290" /></a>
+  <a href="https://github.com/vhbrilhante/pangiz"><img align="center" alt="pangiz" src="https://github-readme-stats.vercel.app/api/pin/?username=vhbrilhante&repo=pangiz&theme=transparent&title_color=3D6BFF&icon_color=3D6BFFicon_color=3D6BFF&text_color=7A8290" /></a>
 </p>
 
 <p align="center">
