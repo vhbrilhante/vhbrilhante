@@ -1,4 +1,4 @@
-# victor brilhante
+# victor hugo brilhante
 
 **redes e infra** · Porto Velho, Rondônia
 
